@@ -1,0 +1,350 @@
+```css
+/* ===========================
+   ATMOS
+   style.css
+=========================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    width:100%;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+/* Background */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-10;
+
+    overflow:hidden;
+
+}
+
+/* Gradient */
+
+.gradient{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        #0f172a,
+
+        #1e3c72,
+
+        #2a5298
+
+    );
+
+}
+
+/* Main */
+
+.app{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+/* Glass Card */
+
+.glass{
+
+    width:100%;
+
+    max-width:420px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    padding:30px;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.35);
+
+}
+
+/* Logo */
+
+.logo{
+
+    font-size:38px;
+
+    letter-spacing:8px;
+
+    font-weight:700;
+
+    text-align:center;
+
+}
+
+/* Greeting */
+
+#greeting{
+
+    text-align:center;
+
+    margin-top:8px;
+
+    color:#dbeafe;
+
+}
+
+/* Weather */
+
+.weather{
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+#city{
+
+    font-size:26px;
+
+    font-weight:600;
+
+}
+
+#weatherIcon{
+
+    width:120px;
+
+    height:120px;
+
+    margin-top:10px;
+
+}
+
+#temperature{
+
+    font-size:68px;
+
+    font-weight:700;
+
+}
+
+#condition{
+
+    font-size:20px;
+
+    color:#e2e8f0;
+
+}
+
+/* Details */
+
+.details{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+/* Card */
+
+.detail-card{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.detail-card:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.15);
+
+}
+
+.detail-card span{
+
+    font-size:30px;
+
+}
+
+.detail-card h4{
+
+    margin-top:10px;
+
+    font-size:16px;
+
+    color:#dbeafe;
+
+}
+
+.detail-card p{
+
+    margin-top:10px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+/* Clock */
+
+.clock{
+
+    margin-top:30px;
+
+    text-align:center;
+
+}
+
+#clock{
+
+    font-size:40px;
+
+    font-weight:600;
+
+}
+
+#date{
+
+    color:#dbeafe;
+
+}
+
+/* UUID */
+
+.user{
+
+    margin-top:30px;
+
+    text-align:center;
+
+}
+
+.user h4{
+
+    margin-bottom:10px;
+
+}
+
+#uuid{
+
+    display:block;
+
+    word-break:break-all;
+
+    color:#bfdbfe;
+
+}
+
+/* Mobile */
+
+@media(max-width:500px){
+
+    .glass{
+
+        padding:22px;
+
+        border-radius:25px;
+
+    }
+
+    #temperature{
+
+        font-size:55px;
+
+    }
+
+    .logo{
+
+        font-size:30px;
+
+        letter-spacing:6px;
+
+    }
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4f46e5;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111827;
+
+}
+```

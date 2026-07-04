@@ -1,0 +1,338 @@
+```css
+/* ===========================================
+   ATMOS
+   animation.css
+=========================================== */
+
+/* Smooth page animation */
+
+*{
+
+    transition:0.4s;
+
+}
+
+/* ===========================================
+   FLOATING GLASS
+=========================================== */
+
+.glass{
+
+    animation:floatCard 6s ease-in-out infinite;
+
+}
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* ===========================================
+   WEATHER ICON
+=========================================== */
+
+#weatherIcon{
+
+    animation:iconFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes iconFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================================
+   LOGO GLOW
+=========================================== */
+
+.logo{
+
+    animation:logoGlow 5s infinite;
+
+}
+
+@keyframes logoGlow{
+
+    0%{
+
+        text-shadow:0 0 10px white;
+
+    }
+
+    50%{
+
+        text-shadow:0 0 25px #60a5fa;
+
+    }
+
+    100%{
+
+        text-shadow:0 0 10px white;
+
+    }
+
+}
+
+/* ===========================================
+   DETAIL CARD
+=========================================== */
+
+.detail-card:hover{
+
+    transform:translateY(-8px) scale(1.03);
+
+}
+
+/* ===========================================
+   STARS
+=========================================== */
+
+.stars{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background-image:
+
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:0;
+
+    animation:twinkle 3s infinite;
+
+}
+
+body.night .stars{
+
+    opacity:0.6;
+
+}
+
+@keyframes twinkle{
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================================
+   CLOUDS
+=========================================== */
+
+.clouds{
+
+    position:absolute;
+
+    width:200%;
+
+    height:100%;
+
+    background:
+
+    radial-gradient(circle,
+    rgba(255,255,255,.15) 20%,
+    transparent 22%);
+
+    background-size:300px 150px;
+
+    animation:cloudMove 70s linear infinite;
+
+    opacity:0;
+
+}
+
+body.cloudy .clouds,
+
+body.rain .clouds{
+
+    opacity:1;
+
+}
+
+@keyframes cloudMove{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(-50%);
+
+    }
+
+}
+
+/* ===========================================
+   RAIN
+=========================================== */
+
+.rain{
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:0;
+
+    background-image:
+
+    repeating-linear-gradient(
+
+        transparent 0 20px,
+
+        rgba(255,255,255,.35) 20px 22px
+
+    );
+
+    background-size:3px 35px;
+
+}
+
+body.rain .rain{
+
+    opacity:1;
+
+    animation:rainFall .4s linear infinite;
+
+}
+
+@keyframes rainFall{
+
+    from{
+
+        background-position:0 0;
+
+    }
+
+    to{
+
+        background-position:-30px 100px;
+
+    }
+
+}
+
+/* ===========================================
+   SNOW
+=========================================== */
+
+.snow{
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:0;
+
+    background-image:
+
+    radial-gradient(white 2px, transparent 2px);
+
+    background-size:50px 50px;
+
+}
+
+body.snow .snow{
+
+    opacity:1;
+
+    animation:snowFall 8s linear infinite;
+
+}
+
+@keyframes snowFall{
+
+    from{
+
+        background-position:0 0;
+
+    }
+
+    to{
+
+        background-position:0 250px;
+
+    }
+
+}
+
+/* ===========================================
+   FADE IN
+=========================================== */
+
+.glass{
+
+    animation:
+
+    fadeIn 1s,
+
+    floatCard 6s ease-in-out infinite;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+```

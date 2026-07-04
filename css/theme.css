@@ -1,0 +1,311 @@
+```css
+/* ==========================
+   ATMOS
+   theme.css
+========================== */
+
+/* ==========================
+   DEFAULT
+========================== */
+
+body{
+
+    transition:1s ease;
+
+}
+
+/* ==========================
+   SUNNY
+========================== */
+
+body.sunny{
+
+    background:
+    linear-gradient(
+        180deg,
+        #56ccf2,
+        #2f80ed,
+        #1363df
+    );
+
+    color:white;
+
+}
+
+/* ==========================
+   CLOUDY
+========================== */
+
+body.cloudy{
+
+    background:
+    linear-gradient(
+        180deg,
+        #6b7280,
+        #4b5563,
+        #374151
+    );
+
+}
+
+/* ==========================
+   RAIN
+========================== */
+
+body.rain{
+
+    background:
+    linear-gradient(
+        180deg,
+        #1e293b,
+        #0f172a,
+        #020617
+    );
+
+}
+
+/* ==========================
+   THUNDER
+========================== */
+
+body.thunder{
+
+    background:
+    linear-gradient(
+        180deg,
+        #111827,
+        #000000
+    );
+
+}
+
+/* ==========================
+   SNOW
+========================== */
+
+body.snow{
+
+    background:
+    linear-gradient(
+        180deg,
+        #f8fafc,
+        #dbeafe,
+        #bfdbfe
+    );
+
+    color:#111827;
+
+}
+
+/* ==========================
+   NIGHT
+========================== */
+
+body.night{
+
+    background:
+    linear-gradient(
+        180deg,
+        #020617,
+        #0f172a,
+        #172554
+    );
+
+}
+
+/* ==========================
+   SUNSET
+========================== */
+
+body.sunset{
+
+    background:
+    linear-gradient(
+        180deg,
+        #ff9966,
+        #ff5e62,
+        #8e44ad
+    );
+
+}
+
+/* ==========================
+   MORNING
+========================== */
+
+body.morning{
+
+    background:
+    linear-gradient(
+        180deg,
+        #f6d365,
+        #fda085,
+        #fcb69f
+    );
+
+}
+
+/* ==========================
+   GLASS CARD
+========================== */
+
+body.sunny .glass{
+
+    background:rgba(255,255,255,.18);
+
+}
+
+body.cloudy .glass{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+body.rain .glass{
+
+    background:rgba(20,20,20,.35);
+
+}
+
+body.thunder .glass{
+
+    background:rgba(0,0,0,.45);
+
+}
+
+body.snow .glass{
+
+    background:rgba(255,255,255,.45);
+
+}
+
+body.night .glass{
+
+    background:rgba(255,255,255,.10);
+
+}
+
+body.sunset .glass{
+
+    background:rgba(255,255,255,.18);
+
+}
+
+body.morning .glass{
+
+    background:rgba(255,255,255,.20);
+
+}
+
+/* ==========================
+   DETAIL CARDS
+========================== */
+
+body.snow .detail-card{
+
+    background:rgba(255,255,255,.65);
+
+    color:#111827;
+
+}
+
+body.rain .detail-card{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+body.thunder .detail-card{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+body.sunny .logo{
+
+    color:#fff9c4;
+
+}
+
+body.night .logo{
+
+    color:#93c5fd;
+
+}
+
+body.snow .logo{
+
+    color:#1e3a8a;
+
+}
+
+body.sunset .logo{
+
+    color:#fff7ed;
+
+}
+
+/* ==========================
+   TEXT COLORS
+========================== */
+
+body.snow #greeting,
+body.snow #condition,
+body.snow #date{
+
+    color:#374151;
+
+}
+
+/* ==========================
+   WEATHER ICON
+========================== */
+
+#weatherIcon{
+
+    transition:.5s;
+
+}
+
+body.sunny #weatherIcon{
+
+    filter:drop-shadow(0 0 15px gold);
+
+}
+
+body.night #weatherIcon{
+
+    filter:drop-shadow(0 0 20px #60a5fa);
+
+}
+
+body.rain #weatherIcon{
+
+    filter:drop-shadow(0 0 15px #38bdf8);
+
+}
+
+body.snow #weatherIcon{
+
+    filter:drop-shadow(0 0 15px white);
+
+}
+
+/* ==========================
+   SMOOTH ANIMATION
+========================== */
+
+body{
+
+    transition:
+
+        background 1s,
+
+        color 1s;
+
+}
+```

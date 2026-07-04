@@ -1,0 +1,221 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color"
+          content="#0f172a">
+
+    <meta name="description"
+          content="Atmos - Beautiful Weather Experience">
+
+    <title>Atmos</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/animation.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+
+    <div class="background">
+
+        <div class="gradient"></div>
+
+        <div class="stars"></div>
+
+        <div class="rain"></div>
+
+        <div class="snow"></div>
+
+        <div class="clouds"></div>
+
+    </div>
+
+    <!-- Main App -->
+
+    <main class="app">
+
+        <!-- Glass Card -->
+
+        <section class="glass">
+
+            <!-- Logo -->
+
+            <header>
+
+                <h1 class="logo">
+
+                    ATMOS
+
+                </h1>
+
+                <p id="greeting">
+
+                    Welcome...
+
+                </p>
+
+            </header>
+
+            <!-- Weather -->
+
+            <section class="weather">
+
+                <h2 id="city">
+
+                    Detecting Location...
+
+                </h2>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather Icon">
+
+                <h1 id="temperature">
+
+                    --°C
+
+                </h1>
+
+                <h3 id="condition">
+
+                    Loading Weather...
+
+                </h3>
+
+            </section>
+
+            <!-- Details -->
+
+            <section class="details">
+
+                <div class="detail-card">
+
+                    <span>💧</span>
+
+                    <h4>Humidity</h4>
+
+                    <p id="humidity">
+
+                        --%
+
+                    </p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <span>💨</span>
+
+                    <h4>Wind</h4>
+
+                    <p id="wind">
+
+                        -- km/h
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="details">
+
+                <div class="detail-card">
+
+                    <span>🌡</span>
+
+                    <h4>Feels Like</h4>
+
+                    <p id="feelsLike">
+
+                        --°C
+
+                    </p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <span>📍</span>
+
+                    <h4>Status</h4>
+
+                    <p id="status">
+
+                        Initializing...
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Time -->
+
+            <section class="clock">
+
+                <h2 id="clock">
+
+                    --:--:--
+
+                </h2>
+
+                <p id="date">
+
+                    Loading Date...
+
+                </p>
+
+            </section>
+
+            <!-- UUID -->
+
+            <section class="user">
+
+                <h4>
+
+                    Your Atmos ID
+
+                </h4>
+
+                <small id="uuid">
+
+                    Generating...
+
+                </small>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+
+    <script src="js/config.js"></script>
+<script src="js/uuid.js"></script>
+<script src="js/clock.js"></script>
+<script src="js/location.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
+```
